@@ -41,12 +41,14 @@ footer{text-align:center;color:#b7d3c4;padding:30px}
 <section id="contato"><h2>Entre em contato</h2><p>Preencha e envie pelo WhatsApp:</p>
 <label>Seu nome<br><input id="nome" style="width:100%;padding:14px;border-radius:12px;border:0"></label><br><br>
 <label>Seu telefone/WhatsApp<br><input id="tel" style="width:100%;padding:14px;border-radius:12px;border:0"></label><br><br>
-<p>O que você quer?</p>
-<label><input type="radio" name="tipo" value="Vender" checked> Vender</label>
-<label><input type="radio" name="tipo" value="Alugar"> Alugar</label>
-<label><input type="radio" name="tipo" value="Comprar"> Comprar</label>
-<label><input type="radio" name="tipo" value="Divulgar meu negócio"> Divulgar meu negócio</label><br><br>
+<p>O que você quer? Clique na setinha e escolha:</p>
+<select id="tipo" style="width:100%;padding:15px;border-radius:12px;border:0;font-size:1rem">
+<option>Quero vender — terreno</option><option>Quero vender — casa</option><option>Quero vender — apartamento</option>
+<option>Quero alugar — casa</option><option>Quero alugar — apartamento</option><option>Quero alugar — casa de férias</option>
+<option>Quero comprar — terreno</option><option>Quero comprar — casa</option><option>Quero comprar — apartamento</option>
+<option>Quero divulgar — loja/comércio</option><option>Quero divulgar — restaurante</option><option>Quero divulgar — imóvel</option>
+<option>Outro (escrevo na mensagem)</option></select><br><br>
 <label>Mensagem<br><textarea id="msg" rows="4" style="width:100%;padding:14px;border-radius:12px;border:0"></textarea></label>
-<a class="btn" href="#" onclick="var t=document.querySelector('input[name=tipo]:checked').value;location.href='https://wa.me/5571986686914?text='+encodeURIComponent('Olá Mônica! Sou '+nome.value+', meu telefone é '+tel.value+'. Quero: '+t+'. '+msg.value);return false">Enviar pelo WhatsApp</a></section></main><footer>Mônica Divulgações — Barra do Jacuípe, Bahia<br>Confiança em cada indicação</footer>
+<a class="btn" href="#" onclick="var t=document.getElementById('tipo').value;location.href='https://wa.me/5571986686914?text='+encodeURIComponent('Olá Mônica! Sou '+nome.value+', meu telefone é '+tel.value+'. Quero: '+t+'. '+msg.value);return false">Enviar pelo WhatsApp</a></section></main><footer>Mônica Divulgações — Barra do Jacuípe, Bahia<br>Confiança em cada indicação</footer>
 <a class="fixed" href="https://wa.me/5571986686914">Chamar no WhatsApp (71) 98668-6914</a>
 </body></html>
