@@ -38,9 +38,9 @@ footer{text-align:center;color:#b7d3c4;padding:30px}
 <div class="plan"><h3>Filmagem aérea com drone</h3><b>R$ 980</b><p>Filmagem aérea de alta qualidade, vídeo profissional de alto impacto e destaque premium para o seu imóvel.</p></div>
 </div></section>
 <section><h2>Quer vender, alugar ou divulgar?</h2><p>Chame a Mônica no WhatsApp <b>(71) 98668-6914</b> ou siga no TikTok <b>@monipsilva2020</b> e no Instagram. Estamos aguardando você!</p></section>
-<section id="contato"><h2>Entre em contato</h2><p>Preencha e envie pelo WhatsApp:</p>
-<label>Seu nome<br><input id="nome" style="width:100%;padding:14px;border-radius:12px;border:0"></label><br><br>
-<label>Seu telefone/WhatsApp<br><input id="tel" style="width:100%;padding:14px;border-radius:12px;border:0"></label><br><br>
+<section id="contato" style="background:#123527;border:1px solid #2b5a43;border-radius:24px;padding:26px"><h2>Entre em contato</h2><p>Preencha e envie pelo WhatsApp:</p>
+<label>Seu nome *<br><input id="nome" style="width:100%;padding:14px;border-radius:12px;border:0"></label><br><br>
+<label>Seu telefone/WhatsApp *<br><input id="tel" style="width:100%;padding:14px;border-radius:12px;border:0"></label><br><br>
 <p>O que você quer? Clique na setinha e escolha:</p>
 <select id="tipo" style="width:100%;padding:15px;border-radius:12px;border:0;font-size:1rem">
 <option>Quero vender — terreno</option><option>Quero vender — casa</option><option>Quero vender — apartamento</option>
@@ -53,6 +53,6 @@ footer{text-align:center;color:#b7d3c4;padding:30px}
 <label>Dimensão / tamanho (ex.: terreno 10x20 m, casa com 3 quartos)<br><input id="dim" style="width:100%;padding:14px;border-radius:12px;border:0"></label><br><br>
 <label>Valor que você quer (venda ou aluguel)<br><input id="valor" placeholder="Ex.: R$ 35 mil" style="width:100%;padding:14px;border-radius:12px;border:0"></label><br><br>
 <label>Mensagem<br><textarea id="msg" rows="4" style="width:100%;padding:14px;border-radius:12px;border:0"></textarea></label>
-<a class="btn" href="#" onclick="var t=document.getElementById('tipo').value;location.href='https://wa.me/5571986686914?text='+encodeURIComponent('Olá Mônica! Sou '+nome.value+', meu telefone é '+tel.value+'. Quero: '+t+'. '+msg.value);return false">Enviar pelo WhatsApp</a><p>📸 Depois de enviar, anexe na conversa umas <b>10 fotos</b> do terreno ou da casa, de ângulos diferentes, internas também, para a Mônica avaliar e divulgar.</p></section></main><footer>Mônica Divulgações — Barra do Jacuípe, Bahia<br>Confiança em cada indicação</footer>
+<a class="btn" href="#" onclick="if(!nome.value||!tel.value){alert('Preencha nome e telefone, são obrigatórios.');return false}var t=document.getElementById('tipo').value;location.href='https://wa.me/5571986686914?text='+encodeURIComponent('Olá Mônica! Sou '+nome.value+', meu telefone é '+tel.value+'. Quero: '+t+'. '+msg.value);return false">Enviar pelo WhatsApp</a><p>📸 Depois de enviar, anexe na conversa umas <b>10 fotos</b> do terreno ou da casa, de ângulos diferentes, internas também, para a Mônica avaliar e divulgar.</p></section></main><footer>Mônica Divulgações — Barra do Jacuípe, Bahia<br>Confiança em cada indicação</footer>
 <a class="fixed" href="https://wa.me/5571986686914">Chamar no WhatsApp (71) 98668-6914</a>
 </body></html>
